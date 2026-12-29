@@ -2,7 +2,7 @@
 
 A sample school website converted from WordPress to [Hugo](https://gohugo.io/) by [Valjean](https://valjean.app/), published at [bizsite-example.valjean.app](https://bizsite-example.valjean.app/). The school is made up.
 
-To repeat the conversion, install Valjean and Hugo, then run these from this folder:
+To repeat the conversion, install Valjean (newer than v0.1.2) and Hugo, then run these from this folder:
 
 ```bash
 valjean convert --force bizsite.newclarity.us.yaml
@@ -21,5 +21,5 @@ hugo
 
 ## What was done by hand
 
-- `layouts/home.html` rebuilds the old front page, and `hugo.toml` holds the old menus. Both were WordPress block templates, which Valjean doesn't convert.
-- The old contact page had a form. A static site can't receive one, so the page gives the e-mail address.
+- The theme in `layouts/` and `static/css/`, including the header and footer. Valjean converted the front page's text (`content/_index.md`) and the menus (in `hugo.toml`); `layouts/home.html` lays that text out, and adds the links the old buttons lacked.
+- The old contact page had a form. A static site can't receive one, so Valjean leaves it out and says so. The page gives the e-mail address.
